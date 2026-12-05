@@ -1,4 +1,4 @@
-# X Verified Follow (X Verified Takip)
+# X Verified Follow
 
 ![Chrome Extension](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
@@ -7,8 +7,6 @@
 **A Chrome extension that follows the verified followers of X (Twitter) accounts you choose: in priority order, within daily and hourly limits, separately for each of your X accounts.**
 
 Growing an X account in a niche usually means following people who already follow the accounts you care about. This extension does that slowly and predictably: it walks the follower lists of your target accounts, picks only verified users and follows them with randomised delays and hard limits.
-
-> The extension's interface is in Turkish.
 
 ## Features
 
@@ -43,11 +41,9 @@ To update, replace the files in the same folder and click the reload (⟳) icon 
 1. Log in to X with the account you want to grow
 2. Open the extension panel and select (or add) the same account at the top
 3. Add the target accounts whose verified followers you want to follow
-4. Press **Başlat** (Start)
+4. Press **Start**
 
-The extension opens a separate working window. Keep it open and not minimised; use another window to browse X. **Durdur** (Stop) stops it and **Şimdi devam et** (Continue now) ends a wait manually.
-
-Full Turkish setup notes are in [`x-verified-takip/KURULUM.txt`](x-verified-takip/KURULUM.txt).
+The extension opens a separate working window. Keep it open and not minimised; use another window to browse X. **Stop** stops it and **Continue now** ends a wait manually.
 
 ## How it works
 
