@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>X Verified Takip</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <div class="title">
+        <img src="icons/icon32.png" alt="" width="20" height="20" />
+        <span>X Verified Takip</span>
+      </div>
+      <span id="state" class="pill">—</span>
+    </header>
+
+    <!-- Profil (X hesabı) seçici -->
+    <section class="profilebar">
+      <label for="profileSel" class="plabel">X hesabı</label>
+      <div class="prow">
+        <select id="profileSel"></select>
+        <button id="addProfileBtn" class="primary" title="X hesabı ekle">+ Hesap</button>
+        <button id="removeProfileBtn" class="ghost danger-text" title="Seçili X hesabını kaldır">Kaldır</button>
+      </div>
+      <div id="addForm" class="addform" hidden>
+        <input id="newHandle" type="text" placeholder="X kullanıcı adın (ör. @hesabim)" />
+        <div class="prow">
+          <select id="copyFrom"></select>
+          <button id="addProfileOk" class="primary">Ekle</button>
+          <button id="addProfileCancel" class="ghost">İptal</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="noProfile" class="empty-big" hidden>
+      Henüz X hesabı eklemedin.<br />Yukarıdan <b>+ Hesap</b> ile hesabını ekle; her hesabın kendi takip listesi ve ayarları olur.
+    </div>
+
+    <div id="profileBody">
+      <section class="controls">
+        <button id="startBtn" class="primary">▶ Başlat</button>
+        <button id="stopBtn" class="danger">■ Durdur</button>
+        <button id="showBtn" class="ghost" title="Çalışma penceresini öne getir">Pencereyi göster</button>
+      </section>
+      <div class="status-row">
+        <div id="status" class="status"></div>
+        <button id="skipBtn" class="ghost small" title="Şu an işlenen hesabı atla, listedeki sonraki hesaba geç">⏭ Sonraki hesap</button>
+        <button id="resumeBtn" class="ghost small" title="Beklemeyi bitirip hemen devam et">Şimdi devam et</button>
+      </div>
+      <div id="msg" class="msg"></div>
+
+      <section class="stats">
+        <div><b id="sToday">0</b><span>bugün</span></div>
+        <div><b id="sHour">0</b><span>son 1 saat</span></div>
+        <div><b id="sTotal">0</b><span>toplam</span></div>
+      </section>
+
+      <section class="card">
+        <h2><span id="listTitle">Takip listesi</span> <small>(yukarıdaki önce işlenir)</small></h2>
+        <ol id="accounts"></ol>
+        <div id="emptyAccounts" class="empty">Liste boş. Aşağıdan verified takipçileri takip edilecek hesapları ekle.</div>
+        <div class="add">
+          <input id="addInput" type="text" placeholder="@kullanici veya x.com/kullanici (birden fazla için virgül)" />
+          <button id="addBtn" class="primary">Ekle</button>
+        </div>
+        <div class="row-btns">
+          <button id="clearAccounts" class="ghost danger-text">Tümünü kaldır</button>
+          <button id="restoreDefaults" class="ghost">Varsayılan 4 hesabı ekle</button>
+        </div>
+      </section>
+
+      <details class="card" id="settingsCard">
+        <summary><span id="settingsTitle">Ayarlar</span></summary>
+        <div class="grid">
+          <label>Günlük limit <input id="dailyLimit" type="number" min="1" step="1" /></label>
+          <label>Saatlik limit <input id="hourlyLimit" type="number" min="1" step="1" /></label>
+          <label>Min bekleme (sn) <input id="minDelaySec" type="number" min="0" step="any" /></label>
+          <label>Max bekleme (sn) <input id="maxDelaySec" type="number" min="0" step="any" /></label>
+          <label>Tekrar kontrol (saat) <input id="recheckHours" type="number" min="0" step="any" /></label>
+          <label>Engelde bekleme (saat) <input id="limitPauseHours" type="number" min="0" step="any" /></label>
+          <label title="Daha önce bitirilmiş bir hesapta art arda bu kadar 'zaten takipte' kişi görülürse yeni takipçi yok sayılır">Güncel sayma eşiği (kişi) <input id="caughtUpStreak" type="number" min="1" step="1" /></label>
+          <label title="Liste taranırken bu kadar saniye boyunca yeni kimse çıkmazsa liste bitti sayılır ve sonraki hesaba geçilir (en az 5)">Liste sonu bekleme (sn) <input id="endIdleSec" type="number" min="5" step="1" /></label>
+        </div>
+        <p class="hint">Ayarlar yalnızca seçili X hesabı için geçerlidir. Bilgi: X günde yaklaşık 400 takibe izin verir; kısa bekleme ve yüksek limitler kısıtlanma riskini artırır.</p>
+        <button id="saveSettings" class="primary">Ayarları kaydet</button>
+      </details>
+    </div>
+
+    <details class="card">
+      <summary>Kayıt ve araçlar</summary>
+      <div class="row-btns">
+        <button id="csvBtn" class="ghost">Takip edilenleri indir (CSV)</button>
+        <button id="resetBtn" class="ghost">Bu hesabın ilerlemesini sıfırla</button>
+        <button id="clearLog" class="ghost">Kaydı temizle</button>
+      </div>
+      <pre id="log"></pre>
+    </details>
+
+    <footer>
+      <a href="#" id="openFull">Tam sayfada aç</a>
+    </footer>
+  </main>
+  <script src="shared.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

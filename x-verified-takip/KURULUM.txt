@@ -1,0 +1,40 @@
+X Verified Takip v2.1 - Kurulum ve Kullanım
+
+KURULUM
+1. Bu zip dosyasını bir klasöre çıkar (ör. Belgeler/x-verified-takip). Klasörü silme; eklenti oradan çalışır.
+2. Chrome'da adres çubuğuna chrome://extensions yaz.
+3. Sağ üstten "Geliştirici modu"nu aç.
+4. "Paketlenmemiş öğe yükle" butonuna bas ve çıkardığın klasörü seç (içinde manifest.json olan klasör).
+   Eski sürüm kuruluysa: dosyaları aynı klasörün üzerine çıkar ve eklentinin yenile (⟳) simgesine bas.
+   Eklenti çalışıyorsa çalışma penceresi yeni sürümle kendiliğinden yeniden yüklenir.
+5. Araç çubuğundaki yapboz simgesinden eklentiyi sabitle (raptiye).
+
+X HESAPLARI (PROFİLLER)
+- Panelin en üstündeki menü senin X hesaplarındır. "+ Hesap" ile ekle, "Kaldır" ile çıkar.
+- Eklerken: boş listeyle, varsayılan 4 hesapla ya da başka bir hesabının listesini/ayarlarını kopyalayarak başlayabilirsin.
+- Her X hesabının kendi takip listesi, ayarları, sayaçları ve ilerlemesi vardır.
+- Menüden hangi hesabı seçersen eklenti o hesabın listesi ve ayarlarıyla çalışır.
+- X'te o hesaba giriş yapmak sana kalmış. Eklenti X'te başka bir hesabın açık olduğunu görürse
+  takip yapmaz, uyarı gösterip bekler.
+
+KULLANIM
+- X'te kullanacağın hesapla giriş yap, panelde aynı hesabı seç, "Başlat"a bas.
+- Eklenti ayrı bir pencere açar ve işi orada yapar. Bu pencereyi simge durumuna küçültme;
+  X'te gezinmek için başka pencere kullan. Mac'te pencerenin tamamen başka pencerelerin
+  arkasında kalması da küçültmekle aynı etkiyi yapabilir; bir kısmı açıkta kalsın.
+- Takip listesi: üstteki hesap önce işlenir. ↑ ↓ ile sırala, ✕ ile kaldır.
+- "⏭ Sonraki hesap" (durum yazısının yanında): o an işlenen hesabı atlar, listedeki
+  sonrakine geçer. Atlanan hesap "bitti ✔" sayılmaz; sonraki turda yine taranır.
+  Takipler arası bekleme atlanmaz, yeni hesapta kalan süre kadar beklenir.
+- Liste taranırken "Liste sonu bekleme" kadar (varsayılan 15 sn) yeni kimse çıkmazsa
+  liste bitti sayılır ve sonraki hesaba geçilir. Ayarlar'dan değiştirebilirsin (en az 5 sn).
+- Takipler arası bekleme sürerken eklenti listeyi taramaya devam eder; liste bitmişse
+  beklemeyi boşa harcamadan sonraki hesaba geçer.
+- Simgedeki rakam seçili hesabın bugünkü takip sayısıdır (mavi: çalışıyor, turuncu: bekleme/uyarı).
+- "Şimdi devam et" bir beklemeyi elle bitirir.
+- Durdurmak için "Durdur". Çalışma penceresini kapatırsan eklenti onu 1 dk içinde yeniden açar.
+- Chrome kapanıp açıldığında, eklenti çalışır durumdaysa kaldığı yerden devam eder.
+
+ESKİ SÜRÜMDEN GEÇİŞ
+- v1'de algılanan X hesapların (ör. @atayumETH) eski takip listesiyle birlikte otomatik olarak profile dönüştürülür.
+- Güncellemeden sonra eklenti durmuş olarak açılır; profili kontrol edip "Başlat"a bas.
